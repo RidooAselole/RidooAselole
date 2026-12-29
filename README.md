@@ -1,21 +1,33 @@
 <h1 align="center">Hi, I'm Muhamad Ridho Ichsani 👋</h1>
-<h3 align="center">Informatics Engineering Student & Aspiring Full-Stack / Mobile Developer</h3>
+<h3 align="center">Informatics Engineering Student | Software Developer & Data Research Enthusiast</h3>
 
 <p align="center">
-  I build web applications, Android apps, and data-driven solutions. Currently studying Informatics Engineering at Universitas Logistik dan Bisnis Internasional (ULBI).
+  I build web applications, Android apps, and data-driven research. Currently pursuing a D4 degree in Informatics Engineering at Universitas Logistik dan Bisnis Internasional (ULBI).
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhamad-ridho-ichsani-1ab3a8398/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00FF66" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/ridoo_aselolee/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=00FF66" alt="Instagram" />
+  </a>
+  <a href="mailto:714250002@msstudent.ulbi.ac.id">
+    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00FF66" alt="Email" />
+  </a>
 </p>
 
 ---
 
 ### 🚀 About Me
 - 🎓 **Education:** D4 Informatics Engineering at ULBI
-- 💻 **Focus:** Web Development (Front-End & Back-End), Android Development, and Data Analysis
-- 🛠️ **Current Project:** Developing **Coneckin**, an Android app to automate campus Wi-Fi authentication
-- 📫 **Reach me at:** `714250002@msstudent.ulbi.ac.id`
+- 💻 **Software Dev:** Web Development (Front-End & Back-End) and Android Development
+- 📊 **Data & Research:** Conducting experimental data analysis and Systematic Literature Reviews (SLR) for academic journals & articles
+- 🛠️ **Current Focus:** Developing **Coneckin** (automated campus Wi-Fi Android app) and expanding data/web portfolio projects
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Research Tools
 
 **Front-End**
 <p>
@@ -39,6 +51,13 @@
 <p>
   <img src="https://img.shields.io/badge/Kotlin-0d1117?style=for-the-badge&logo=kotlin&logoColor=00FF66" />
   <img src="https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=00FF66" />
+</p>
+
+**Data Analysis & Research**
+<p>
+  <img src="https://img.shields.io/badge/Jupyter-0d1117?style=for-the-badge&logo=jupyter&logoColor=00FF66" />
+  <img src="https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=00FF66" />
+  <img src="https://img.shields.io/badge/SLR_%7C_Watase-0d1117?style=for-the-badge&logoColor=00FF66" />
 </p>
 
 **Tools & Design**
