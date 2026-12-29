@@ -70,7 +70,10 @@
 
 ---
 
-### 📊 GitHub Stats
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=RidooAselole&theme=dark&background=0D1117&ring=00FF66&fire=00FF66&currStreakLabel=00FF66&border=30363D" alt="GitHub Streak" />
+</p>
+
 
 <p align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=RidooAselole&show_icons=true&bg_color=0d1117&title_color=00FF66&icon_color=00FF66&text_color=c9d1d9&border_color=30363d" />
